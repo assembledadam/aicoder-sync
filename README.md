@@ -1,4 +1,4 @@
-# aicoder-sync
+# AICoder.Guru Sync
 
 Daily cron that exports [Claude Code](https://claude.ai/claude-code) usage via [`ccusage`](https://github.com/yuzudev/ccusage) and uploads to [aicoder.guru](https://aicoder.guru).
 
